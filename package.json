@@ -35,6 +35,7 @@
     "standard-node-template": "8.1.0",
     "textlint-tester": "^15.2.2"
   },
+  "type": "module",
   "engines": {
     "node": ">=22.11"
   }
