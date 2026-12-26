@@ -1,4 +1,3 @@
-'use strict';
 
 const { default: TextLintTester } = require('textlint-tester');
 const tester = new TextLintTester();

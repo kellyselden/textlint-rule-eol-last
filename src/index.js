@@ -1,4 +1,3 @@
-'use strict';
 
 function reporter(context, {
   newline = 'always',
